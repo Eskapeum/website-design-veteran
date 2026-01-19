@@ -1,0 +1,32 @@
+{
+  "name": "website-design-veteran",
+  "owner": {
+    "name": "Eskapeum",
+    "email": ""
+  },
+  "metadata": {
+    "description": "35 years of UX expertise in a conversational design skill. Creates distinctive, non-generic websites through strategic questioning and 2025-2026 design trends.",
+    "version": "2.0.0"
+  },
+  "plugins": [
+    {
+      "name": "website-design-veteran",
+      "source": "./",
+      "description": "Conversational website design with 35 years of UX expertise, updated for 2025-2026 trends",
+      "version": "2.0.0",
+      "author": {
+        "name": "Eskapeum"
+      },
+      "license": "MIT",
+      "keywords": [
+        "website-design",
+        "ux-design",
+        "landing-page",
+        "css-2025",
+        "design-system",
+        "conversational-design"
+      ],
+      "category": "design"
+    }
+  ]
+}

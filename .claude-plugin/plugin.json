@@ -1,0 +1,22 @@
+{
+  "name": "website-design-veteran",
+  "version": "2.0.0",
+  "description": "Conversational website design system built on 35 years of UX expertise. Creates outstanding, non-generic designs through strategic questioning. Updated with 2025-2026 design trends, modern CSS capabilities, and emerging interaction patterns.",
+  "author": {
+    "name": "Eskapeum",
+    "url": "https://github.com/Eskapeum"
+  },
+  "repository": "https://github.com/Eskapeum/website-design-veteran",
+  "license": "MIT",
+  "keywords": [
+    "website-design",
+    "ux-design",
+    "landing-page",
+    "css-2025",
+    "design-system",
+    "conversational-design",
+    "web-development"
+  ],
+  "commands": "./commands/",
+  "skills": "./skills/"
+}
